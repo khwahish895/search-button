@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: #0e0e0e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: #1b1b1b;
+    padding: 12px 20px;
+    border-radius: 40px;
+    transition: 0.5s;
+    border: 2px solid #222;
+}
+
+/* Glow when hovering */
+.search-container:hover {
+    box-shadow: 
+        0 0 10px #00d2ff,
+        0 0 20px #00d2ff,
+        0 0 40px #00d2ff;
+    border-color: #00d2ff;
+}
+
+.search-container input {
+    width: 0;
+    opacity: 0;
+    padding: 8px;
+    font-size: 16px;
+    color: #fff;
+    background: transparent;
+    border: none;
+    outline: none;
+    transition: 0.4s ease;
+}
+
+/* When hover → expand input */
+.search-container:hover input {
+    width: 180px;
+    opacity: 1;
+}
+
+.search-btn {
+    color: #fff;
+    font-size: 26px;
+    cursor: pointer;
+    padding-left: 10px;
+    transition: 0.4s ease;
+}
+
+/* Glow on icon */
+.search-container:hover .search-btn {
+    color: #00d2ff;
+    text-shadow: 
+        0 0 8px #00d2ff,
+        0 0 15px #00d2ff;
+}
